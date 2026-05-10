@@ -1,0 +1,6 @@
+/workspace/UpDream-Assistant/build_manual/gen/com/updream/assistant/R.java
+/workspace/UpDream-Assistant/app/src/main/java/com/updream/assistant/SplashActivity.java
+/workspace/UpDream-Assistant/app/src/main/java/com/updream/assistant/WebStorageUtils.java
+/workspace/UpDream-Assistant/app/src/main/java/com/updream/assistant/FloatingAssistant.java
+/workspace/UpDream-Assistant/app/src/main/java/com/updream/assistant/MainActivity.java
+/workspace/UpDream-Assistant/app/src/main/java/com/updream/assistant/TutorialPanel.java
